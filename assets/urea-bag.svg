@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ureaBagGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+    <linearGradient id="ureaStripe" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="ureaAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#064e3b" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="stitchGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Glow -->
+  <circle cx="200" cy="270" r="160" fill="#dcfce7" opacity="0.6" filter="blur(20px)"/>
+
+  <!-- Sack Body -->
+  <path d="M 100 80 
+           C 95 65, 80 60, 65 65 
+           C 60 120, 62 380, 75 430 
+           C 90 455, 310 455, 325 430 
+           C 338 380, 340 120, 335 65 
+           C 320 60, 305 65, 300 80 
+           Z" 
+        fill="url(#ureaBagGrad)" 
+        stroke="#86efac" 
+        stroke-width="3" 
+        filter="url(#shadow)"/>
+
+  <!-- Sack Wrinkles / Folds -->
+  <path d="M 75 140 Q 120 160 200 150 T 325 140" fill="none" stroke="#bbf7d0" stroke-width="2.5" opacity="0.7"/>
+  <path d="M 80 280 Q 150 300 200 290 T 320 280" fill="none" stroke="#bbf7d0" stroke-width="2.5" opacity="0.7"/>
+  <path d="M 85 390 Q 180 410 315 390" fill="none" stroke="#bbf7d0" stroke-width="2.5" opacity="0.7"/>
+
+  <!-- Top Stitching & Seam -->
+  <path d="M 65 65 Q 200 85 335 65" fill="none" stroke="url(#stitchGrad)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 65 65 Q 200 85 335 65" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="6,5"/>
+
+  <!-- Top Ribbon Ear Grips -->
+  <path d="M 65 65 C 50 50, 60 30, 80 45 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M 335 65 C 350 50, 340 30, 320 45 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+
+  <!-- Blue Header Brand Stripe -->
+  <path d="M 70 110 Q 200 125 330 110 L 328 175 Q 200 190 72 175 Z" fill="url(#ureaStripe)"/>
+  
+  <text x="200" y="142" text-anchor="middle" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="24" fill="#ffffff" letter-spacing="3">
+    PUPUK INDONESIA
+  </text>
+  <text x="200" y="165" text-anchor="middle" font-family="'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="12" fill="#bae6fd" letter-spacing="2">
+    HOLDING PUPUK INDONESIA
+  </text>
+
+  <!-- Big UREA Label -->
+  <rect x="90" y="200" width="220" height="90" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+  <text x="200" y="258" text-anchor="middle" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="54" fill="#0369a1" letter-spacing="4">
+    UREA
+  </text>
+  <text x="200" y="280" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="14" fill="#15803d" letter-spacing="2">
+    NITROGEN 46% (PRILL)
+  </text>
+
+  <!-- SNI & Certified Badge -->
+  <circle cx="130" cy="335" r="24" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="130" y="333" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="11" fill="#15803d">SNI</text>
+  <text x="130" y="345" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="7" fill="#166534">2801:2010</text>
+
+  <!-- Netto Badge -->
+  <rect x="175" y="320" width="135" height="32" rx="8" fill="url(#ureaAccent)"/>
+  <text x="242" y="341" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="16" fill="#ffffff" letter-spacing="1">
+    BERAT: 50 KG
+  </text>
+
+  <!-- Usage subtitle & Warning -->
+  <text x="200" y="380" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="11" fill="#0f766e">
+    PUPUK BERSUBSIDI PEMERINTAH
+  </text>
+  <text x="200" y="398" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="600" font-size="10" fill="#64748b">
+    BARANG DALAM PENGAWASAN
+  </text>
+
+  <!-- Bottom Stitching -->
+  <path d="M 85 435 Q 200 450 315 435" fill="none" stroke="#94a3b8" stroke-width="4" stroke-dasharray="5,4"/>
+</svg>

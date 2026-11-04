@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TANI PUPUK - Sistem Pemesanan & Distribusi Pupuk Pertanian</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              dark: '#0d4722',
+              primary: '#0b6637',
+              accent: '#22c55e',
+              pill: '#4ade80'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Custom Theme Styles from Design Mockups -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#f8fafc] text-slate-800 min-h-screen flex flex-col antialiased">
+
+  <!-- TOP NAVIGATION BAR (ROLE & VIEW SWITCHER) -->
+  <header id="top-nav-bar" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs"></header>
+
+  <!-- MAIN APP CONTAINER (RENDERS 15 SCREENS OF TANI PUPUK) -->
+  <div id="app-container" class="flex-1"></div>
+
+  <!-- FLOATING QUICK GALLERY BUTTON (BOTTOM LEFT) -->
+  <div class="fixed bottom-5 left-5 z-40">
+    <button onclick="app.openDesignGalleryModal()" class="px-3.5 py-2 bg-white/95 hover:bg-white text-[#0b6637] border-2 border-[#0b6637] rounded-full text-xs font-black shadow-xl flex items-center space-x-2 transition-transform hover:scale-105 backdrop-blur-md">
+      <i data-lucide="layout" class="w-4 h-4 text-[#0b6637]"></i>
+      <span>15 Halaman Desain Asli</span>
+    </button>
+  </div>
+
+  <!-- GLOBAL MODAL CONTAINER -->
+  <div id="global-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 modal-overlay hidden">
+    <div id="global-modal-content" class="bg-white rounded-3xl shadow-2xl overflow-hidden max-h-[92vh] overflow-y-auto"></div>
+  </div>
+
+  <!-- TOAST NOTIFICATIONS CONTAINER -->
+  <div id="toast-container"></div>
+
+  <!-- MASTER DATA & CORE APPLICATION -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

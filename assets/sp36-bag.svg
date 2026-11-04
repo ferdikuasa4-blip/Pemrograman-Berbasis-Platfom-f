@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="spBagGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="spGreyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <circle cx="200" cy="270" r="160" fill="#e2e8f0" opacity="0.6" filter="blur(20px)"/>
+  <path d="M 100 80 C 95 65, 80 60, 65 65 C 60 120, 62 380, 75 430 C 90 455, 310 455, 325 430 C 338 380, 340 120, 335 65 C 320 60, 305 65, 300 80 Z" fill="url(#spBagGrad)" stroke="#64748b" stroke-width="3" filter="url(#shadow)"/>
+  <path d="M 65 65 Q 200 85 335 65" fill="none" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 65 65 Q 200 85 335 65" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6,5"/>
+  <path d="M 70 108 Q 200 122 330 108 L 328 172 Q 200 186 72 172 Z" fill="url(#spGreyGrad)"/>
+  <text x="200" y="140" text-anchor="middle" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="22" fill="#ffffff" letter-spacing="3">PETROKIMIA GRESIK</text>
+  <text x="200" y="162" text-anchor="middle" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="12" fill="#cbd5e1" letter-spacing="2">SUPER PHOSPHATE</text>
+  <rect x="85" y="196" width="230" height="96" rx="12" fill="#ffffff" stroke="#475569" stroke-width="2.5"/>
+  <text x="200" y="250" text-anchor="middle" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="52" fill="#334155" letter-spacing="3">SP-36</text>
+  <text x="200" y="278" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="14" fill="#047857" letter-spacing="2">FOSFAT 36% (P2O5)</text>
+  <rect x="135" y="348" width="130" height="32" rx="8" fill="#475569"/>
+  <text x="200" y="370" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="16" fill="#ffffff" letter-spacing="1">BERAT: 50 KG</text>
+  <text x="200" y="405" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="11" fill="#475569">MEMPERKUAT AKAR &amp; PEMBUNGAAN</text>
+</svg>

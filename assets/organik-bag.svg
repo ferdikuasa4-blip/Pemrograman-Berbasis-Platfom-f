@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="orgBagGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fefae0"/>
+      <stop offset="60%" stop-color="#faedcd"/>
+      <stop offset="100%" stop-color="#e9edc9"/>
+    </linearGradient>
+    <linearGradient id="orgGreenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2d6a4f"/>
+      <stop offset="100%" stop-color="#1b4332"/>
+    </linearGradient>
+    <linearGradient id="orgBrownGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8c5a3c"/>
+      <stop offset="100%" stop-color="#653f28"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#3d2c1d" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Background Glow -->
+  <circle cx="200" cy="270" r="160" fill="#d8f3dc" opacity="0.6" filter="blur(20px)"/>
+
+  <!-- Sack Body (Burlap / Eco Kraft Look) -->
+  <path d="M 100 80 
+           C 95 65, 80 60, 65 65 
+           C 60 120, 62 380, 75 430 
+           C 90 455, 310 455, 325 430 
+           C 338 380, 340 120, 335 65 
+           C 320 60, 305 65, 300 80 
+           Z" 
+        fill="url(#orgBagGrad)" 
+        stroke="#8c5a3c" 
+        stroke-width="3" 
+        filter="url(#shadow)"/>
+
+  <!-- Sack Texture / Natural Folds -->
+  <path d="M 75 140 Q 120 160 200 150 T 325 140" fill="none" stroke="#d4a373" stroke-width="2.5" opacity="0.7"/>
+  <path d="M 80 280 Q 150 300 200 290 T 320 280" fill="none" stroke="#d4a373" stroke-width="2.5" opacity="0.7"/>
+  <path d="M 85 390 Q 180 410 315 390" fill="none" stroke="#d4a373" stroke-width="2.5" opacity="0.7"/>
+
+  <!-- Top Stitching -->
+  <path d="M 65 65 Q 200 85 335 65" fill="none" stroke="#b08968" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 65 65 Q 200 85 335 65" fill="none" stroke="#582f0e" stroke-width="2" stroke-dasharray="6,5"/>
+
+  <!-- Top Ribbon Ear Grips -->
+  <path d="M 65 65 C 50 50, 60 30, 80 45 Z" fill="#faedcd" stroke="#8c5a3c" stroke-width="2"/>
+  <path d="M 335 65 C 350 50, 340 30, 320 45 Z" fill="#faedcd" stroke="#8c5a3c" stroke-width="2"/>
+
+  <!-- Top Brand Stripe -->
+  <path d="M 70 108 Q 200 122 330 108 L 328 172 Q 200 186 72 172 Z" fill="url(#orgGreenGrad)"/>
+  
+  <text x="200" y="138" text-anchor="middle" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="22" fill="#ffffff" letter-spacing="3">
+    PETROGANIK INDONESIA
+  </text>
+  <text x="200" y="160" text-anchor="middle" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="12" fill="#d8f3dc" letter-spacing="2">
+    100% BAHAN ALAMI KAYA HUMUS
+  </text>
+
+  <!-- Big ORGANIK Label with Leaf Icon -->
+  <rect x="85" y="196" width="230" height="96" rx="12" fill="#ffffff" stroke="#2d6a4f" stroke-width="2.5"/>
+  <text x="200" y="248" text-anchor="middle" font-family="'Impact', 'Arial Black', sans-serif" font-weight="900" font-size="44" fill="#2d6a4f" letter-spacing="3">
+    ORGANIK
+  </text>
+  <text x="200" y="278" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="14" fill="#8c5a3c" letter-spacing="2">
+    C-ORGANIK &gt; 15% (GRANUL)
+  </text>
+
+  <!-- Leaf Emblem in middle -->
+  <circle cx="200" cy="324" r="18" fill="#d8f3dc" stroke="#40916c" stroke-width="2"/>
+  <path d="M 194 330 C 194 318, 206 314, 206 318 C 206 330, 194 330, 194 330 Z" fill="#2d6a4f"/>
+
+  <!-- Netto Badge -->
+  <rect x="135" y="352" width="130" height="32" rx="8" fill="url(#orgBrownGrad)"/>
+  <text x="200" y="374" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="16" fill="#ffffff" letter-spacing="1">
+    BERAT: 40 KG
+  </text>
+
+  <text x="200" y="406" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="11" fill="#1b4332">
+    MENYUBURKAN TANAH &amp; RAMAH LINGKUNGAN
+  </text>
+
+  <!-- Bottom Stitching -->
+  <path d="M 85 435 Q 200 450 315 435" fill="none" stroke="#8c5a3c" stroke-width="4" stroke-dasharray="5,4"/>
+</svg>

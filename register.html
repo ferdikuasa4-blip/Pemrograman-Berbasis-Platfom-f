@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Akun - TANI PUPUK</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-paddy-bg min-h-screen flex items-center justify-center p-4">
+
+  <div class="bg-white rounded-3xl p-8 sm:p-10 max-w-sm w-full shadow-2xl border border-slate-100 text-center space-y-6">
+    
+    <div class="flex flex-col items-center space-y-1">
+      <a href="index.html">
+        <img src="assets/logo.svg" alt="TANI PUPUK" class="h-10 w-auto mb-1">
+      </a>
+      <h2 class="text-lg font-black text-slate-800">Daftar Akun</h2>
+    </div>
+
+    <form onsubmit="event.preventDefault(); window.location.href = 'index.html#petani';" class="space-y-3 text-xs text-left">
+      
+      <div class="relative">
+        <i data-lucide="user" class="w-4 h-4 absolute left-3.5 top-3.5 text-slate-400"></i>
+        <input type="text" placeholder="Nama Lengkap" value="Budi Santoso" required class="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-800 font-medium focus:outline-none focus:ring-2 focus:ring-[#0b6637]">
+      </div>
+
+      <div class="relative">
+        <i data-lucide="credit-card" class="w-4 h-4 absolute left-3.5 top-3.5 text-slate-400"></i>
+        <input type="text" placeholder="NIK" value="7201010101010001" required class="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-800 font-medium focus:outline-none focus:ring-2 focus:ring-[#0b6637]">
+      </div>
+
+      <div class="relative">
+        <i data-lucide="phone" class="w-4 h-4 absolute left-3.5 top-3.5 text-slate-400"></i>
+        <input type="text" placeholder="Nomor HP" value="0812-3456-7890" required class="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-800 font-medium focus:outline-none focus:ring-2 focus:ring-[#0b6637]">
+      </div>
+
+      <div class="relative">
+        <i data-lucide="map-pin" class="w-4 h-4 absolute left-3.5 top-3.5 text-slate-400"></i>
+        <input type="text" placeholder="Alamat" value="Desa Sejahtera, Kec. Tani Makmur" required class="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-slate-800 font-medium focus:outline-none focus:ring-2 focus:ring-[#0b6637]">
+      </div>
+
+      <button type="submit" class="w-full mt-2 py-3 bg-[#0b6637] hover:bg-[#08522b] text-white font-extrabold rounded-xl text-xs shadow-md transition-all">
+        Daftar
+      </button>
+    </form>
+
+    <p class="text-xs text-slate-600">
+      Sudah punya akun? <a href="login.html" class="text-[#0b6637] font-bold hover:underline">Login</a>
+    </p>
+
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
